@@ -1,5 +1,5 @@
 {
-  "version": "1.8.2",
+  "version": "1.8.3",
   "images": {
     "tree": {
       "asset": "afterglo2_tree.bin",
@@ -10,10 +10,10 @@
     },
     "roofline": {
       "asset": "afterglo2_roofline.bin",
-      "url": "https://github.com/gamesum/firmware-update/releases/download/fw2-1.8.2/afterglo2_roofline.bin",
-      "sha256": "e5a395d25133c417f891ab2353e5c14ed02ed2052b18f17132f8da92cb96bd2e",
-      "size": 1406528,
-      "version": "1.8.2",
+      "url": "https://github.com/gamesum/firmware-update/releases/download/fw2-1.8.3/afterglo2_roofline.bin",
+      "sha256": "2719feca992dd97d7660eef1b20e91342d52267540b9b356f5569675937a68da",
+      "size": 1405888,
+      "version": "1.8.3",
       "minAppBuild": 84
     },
     "arch": {
